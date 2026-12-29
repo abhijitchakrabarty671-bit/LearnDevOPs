@@ -1,0 +1,24 @@
+<template>
+	<lightning-card title="Child Component">
+		<lightning-button-icon icon-name="utility:add" variant="brand" alternative-text="Show More" label='ADD'
+			slot="actions" onclick={handleclick} value={storeValue}>
+		</lightning-button-icon>
+		<br>
+		<lightning-button-icon icon-name="utility:dash" variant="brand" alternative-text="Show More" slot="actions"
+			label='Minus' onclick={handleminus} value={storeValued}></lightning-button-icon>
+
+		<lightning-input type="text" variant="standard" name="name" label="Child Component Input"
+			placeholder="type here..." value={childMesaage} onchange={onchangeHandeler}></lightning-input>
+		<div class="slds-box slds-m-around_small">
+			<lightning-button variant="neutral" label="Child button" onclick={handleButtonClick}></lightning-button>
+			<p class="slds-p-horizontal_small">{childMsg}</p>
+			<div class="slds-m-left--x-small">
+				Message from parent lWC : {message}
+			</div>
+		</div>
+		<div class="slds-m-left--x-small">
+				Message from parent lWC with EVENT : {Vartemcheck}
+			</div>
+		
+	</lightning-card>
+</template>

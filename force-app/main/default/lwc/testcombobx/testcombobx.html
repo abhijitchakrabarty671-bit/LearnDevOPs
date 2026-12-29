@@ -1,0 +1,28 @@
+<template>
+<lightning-card title="parent Component" >
+        <!-- Your content goes here -->
+         <p class="slds-p-horizontal_large">Component 1 </p>
+   <lightning-layout>
+        <div class="slds-p-around_medium">
+            <lightning-layout-item padding="around-small">
+            <lightning-input label="Account Name" name ="AccountName" value={AccountName} onchange={handleonchange}></lightning-input>
+            </lightning-layout-item>
+            <lightning-layout-item padding="around-small">
+             <lightning-input label="Account Email" name ="AccountEmail" value={AccountEmail} onchange={handleonchange}></lightning-input>
+               </lightning-layout-item>
+             <lightning-layout-item padding="around-small">
+              <lightning-input label="Account Phone" name ="AccountPhone" value={AccountPhone} onchange={handleonchange}></lightning-input>
+                </lightning-layout-item>
+                <lightning-button variant="success" label="Send Data" title="titleName" onclick={handleClick}></lightning-button>
+        </div>
+        </lightning-layout>
+        l
+        <div class="slds-p-around_medium">
+    <c-learnlms  onchildevent2={handleChildEvent}></c-learnlms>
+    </div>
+    <div class="slds-p-around_x-small">
+            File upload response from child : {childMesaage}
+        </div>
+    
+</lightning-card>
+</template>

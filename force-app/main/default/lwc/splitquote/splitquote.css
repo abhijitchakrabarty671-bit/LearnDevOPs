@@ -1,0 +1,15 @@
+.period-row {
+    display: flex;
+    gap: 1rem;
+    padding: 6px 0;
+}
+
+.section-title {
+    margin: 1rem 0 0.5rem 0;
+    font-weight: bold;
+}
+
+.footer-buttons {
+    margin-top: 1rem;
+    text-align: right;
+}

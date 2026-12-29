@@ -1,0 +1,37 @@
+<template>
+    <lightning-card  variant="Narrow"  title="Leads" icon-name="standard:lead">
+        <lightning-button-icon  icon-name="utility:down" variant="border-filled" alternative-text="Show More" slot="actions"></lightning-button-icon>
+        <div class="slds-grid slds-gutters">
+<div class="slds-col">
+<lightning-combobox
+    name="Status"
+    label="Status"
+    value={valueodStatus}
+    placeholder="Select Status"
+    options={statusoptions}
+    onchange={handleChange} ></lightning-combobox>
+</div>
+<div class="slds-col">
+<lightning-combobox
+    name="User"
+    label="User"
+    value={valueofUser}
+    placeholder="Select USers"
+    options={useroptions}
+    onchange={handleChange}>
+</lightning-combobox>
+</div>
+
+</div>
+   
+<lightning-datatable
+    key-field="id"
+    data={dataList}
+    show-row-number-column
+    row-number-offset={rowOffset}
+    hide-checkbox-column
+    columns={columnsList}
+    onrowaction={handleRowAction}>
+</lightning-datatable>
+ </lightning-card>
+</template>

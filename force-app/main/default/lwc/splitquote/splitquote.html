@@ -1,0 +1,45 @@
+<template>
+    <lightning-card title="Quote Split Demo UI" icon-name="custom:custom63">
+
+        <!-- Top Fields -->
+        <div class="slds-grid slds-wrap slds-m-around_small">
+            <lightning-input class="slds-col slds-size_1-of-4" type="date" label="Start Date" value={startDate}></lightning-input>
+            <lightning-input class="slds-col slds-size_1-of-4" type="date" label="End Date" value={endDate}></lightning-input>
+            <lightning-input class="slds-col slds-size_1-of-4" type="number" label="Annual Uplift %" value={annualUplift}></lightning-input>
+            <lightning-input class="slds-col slds-size_1-of-4" type="number" label="Subscription Term" value={subscriptionTerm}></lightning-input>
+        </div>
+
+      
+
+        <!-- Split Period Section -->
+        <h3 class="section-title">Split Periods</h3>
+
+        <template for:each={periods} for:item="period">
+            <div key={period.id} class="period-row">
+                <lightning-input type="date" label="Start" value={period.start}></lightning-input>
+                <lightning-input type="date" label="End" value={period.end}></lightning-input>
+                <lightning-input type="text" label="Months" value={period.months} disabled></lightning-input>
+                <lightning-button-icon icon-name="utility:delete" alternative-text="Remove" variant="border-filled"></lightning-button-icon>
+            </div>
+        </template>
+
+        <lightning-button label="Add Period" variant="neutral" class="slds-m-left_small"></lightning-button>
+
+        
+        <!-- Quote Line Items Table -->
+        <h3 class="section-title">Quote Lines</h3>
+
+        <lightning-datatable
+            key-field="id"
+            data={quoteLines}
+            columns={columns}>
+        </lightning-datatable>
+
+        <!-- Footer Buttons -->
+        <div class="footer-buttons">
+            <lightning-button label="Save" variant="brand"></lightning-button>
+            <lightning-button label="Reset" class="slds-m-left_small"></lightning-button>
+        </div>
+
+    </lightning-card>
+</template>

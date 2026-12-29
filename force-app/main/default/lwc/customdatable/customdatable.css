@@ -1,0 +1,15 @@
+.table-container {
+    max-height: 400px; /* Adjust height as needed */
+    overflow-y: auto;
+}
+
+.slds-table th {
+    cursor: pointer;
+    position: relative;
+}
+
+.slds-table th span {
+    display: inline-block;
+    margin-left: 5px;
+    opacity: 0.5;
+}

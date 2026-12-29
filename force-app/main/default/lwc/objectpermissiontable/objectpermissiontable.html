@@ -1,0 +1,17 @@
+<template>
+<lightning-card  variant="Brand"  title="User Permission" icon-name="standard:employee_contact">
+    <lightning-button-icon  icon-name="utility:down" variant="border-filled" alternative-text="Show More" slot="actions"></lightning-button-icon>
+    <lightning-datatable
+        key-field="id"
+        data={Data}
+        show-row-number-column
+        
+        hide-checkbox-column
+        columns={columnsList}
+        onrowaction={handleRowAction}>
+    </lightning-datatable>
+    <!-- <p class="slds-p-horizontal_small">Card Body Narrow (custom component)</p> -->
+    <!-- row-number-offset={rowOffset} -->
+    <!-- <p slot="footer">Card Footer</p> -->
+</lightning-card>
+</template>

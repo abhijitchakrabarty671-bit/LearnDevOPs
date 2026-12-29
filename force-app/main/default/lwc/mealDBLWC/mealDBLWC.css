@@ -1,0 +1,32 @@
+.hero-section{
+	background-image: url('/resource/MealDB') ;
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+	min-height: 400px;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	color: rgb(213, 236, 236);
+	padding: 20px;
+
+}
+.hero-header{
+font-size: medium;
+font-weight: bold;
+color: blueviolet;
+margin-bottom: 20px;
+
+}
+.hero-content{
+	background: aliceblue;
+	text-align: center;
+	padding: 20px;
+	border-radius: 8px;
+	width: 100%;
+	max-width: 600px;
+	color: black;
+
+	
+
+}

@@ -1,0 +1,12 @@
+<template>
+<lightning-card  variant="Narrow"  title="Hello" icon-name="standard:account">
+    <div class="Slds-p-around-small">
+         <lightning-tree-grid
+         hide-checkbox-column
+                columns={gridColumns}
+                data={gridData}
+                key-field="Name"
+            ></lightning-tree-grid>
+        </div>
+</lightning-card>
+</template>

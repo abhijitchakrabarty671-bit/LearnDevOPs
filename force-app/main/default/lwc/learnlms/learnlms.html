@@ -1,0 +1,20 @@
+<template>
+
+<lightning-card  variant="Narrow"  title="Component 2" icon-name="standard:account">
+    <lightning-button-icon  icon-name="utility:down" variant="border-filled" alternative-text="Show More" slot="actions"></lightning-button-icon>
+    <lightning-layout>
+    <p class="slds-p-horizontal_small">Account Name; {AccountName}</p>
+     <p class="slds-p-horizontal_small"> Account Email ;{AccountEmail}</p>
+       <p class="slds-p-horizontal_small">Account Phone ;{AccountPhone}</p>
+         </lightning-layout>
+
+         <lightning-file-upload
+          label="Attach receipt"
+          name="fileUploader"
+          accept=".csv,.doc,.xsl,.pdf"
+          record-id="0015j00001SjnrIAAR"
+          onuploadfinished={handleUploadFinished}
+          multiple>
+         </lightning-file-upload>
+</lightning-card>
+</template>

@@ -1,0 +1,14 @@
+<template>
+<lightning-card>
+    <div class="slds-p-around_medium">
+<lightning-button variant="brand" label="Export Contact" title="titleName"  icon-name="utility:download" onclick={handleClick}></lightning-button>
+    </div>
+</br>
+    <lightning-datatable
+        key-field="Id"
+        data={allAccounts}
+        columns={columnsList}
+        onrowselection={handleRowselection}>
+    </lightning-datatable>
+</lightning-card>
+</template>

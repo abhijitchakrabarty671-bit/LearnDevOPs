@@ -1,0 +1,42 @@
+<template>
+    <div class="table-container">
+        <table class="slds-table slds-table_bordered slds-table_resizable-cols">
+            <thead>
+                <tr>
+                    <th data-key="WorkOrderNumber" onclick={handleSort}>
+                        Work Order Name
+                        <span class="slds-icon_container slds-icon-utility-arrowdown"></span>
+                    </th>
+                    <th data-key="Owner.Name" onclick={handleSort}>
+                        Owner
+                    </th>
+                    <th data-key="Priority" onclick={handleSort}>
+                        Priority
+                    </th>
+                    <th data-key="Due_Date__c" onclick={handleSort}>
+                        Due Date
+                    </th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                <template for:each={workOrderData} for:item="row">
+                    <tr key={row.Id}>
+                        <td>{row.WorkOrderNumber}</td>
+                        <td>{row.Owner.Name}</td>
+                        <td>{row.Priority}</td>
+                        <td>{row.Due_Date__c}</td>
+                        <td>
+                            <button class="slds-button slds-button_neutral" data-id={row.Id} data-action="edit" onclick={handleRowAction}>
+                                Edit
+                            </button>
+                            <button class="slds-button slds-button_destructive" data-id={row.Id} data-action="delete" onclick={handleRowAction}>
+                                Delete
+                            </button>
+                        </td>
+                    </tr>
+                </template>
+            </tbody>
+        </table>
+    </div>
+</template>

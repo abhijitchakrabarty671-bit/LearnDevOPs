@@ -1,0 +1,40 @@
+<template>
+<lightning-card title="Leave Tracker Component" icon-name="standard:data_cloud">
+  <lightning-tabset variant="standard" active-tab-value="one">
+    <lightning-tab label="My Leaves(Emp)" value="one">
+
+       <lightning-icon icon-name='action:new' alternative-text='new' size='small' title='Create Leave Request' variant="border-filled"></lightning-icon>
+       <div class="slds-padding-around-small">
+        <lightning-datatable
+            key-field="Id"
+            data={leavelist}
+            columns={columnsList}
+            onrowaction={handleRowAction}>
+        </lightning-datatable>
+        <!--table style="width:100%">
+  <tr>
+    <th>Company</th>
+    <th>Contact</th>
+    <th>Country</th>
+  </tr>
+  <tr>
+    <td>Alfreds Futterkiste</td>
+    <td>Maria Anders</td>
+    <td>Germany</td>
+  </tr>
+  <tr>
+    <td>Centro comercial Moctezuma</td>
+    <td>Francisco Chang</td>
+    <td>Mexico</td>
+  </tr>
+</table-->
+
+       </div>
+    </lightning-tab>
+    <lightning-tab label="Leave Request(Mang)" value="two">
+        Two Content !
+    </lightning-tab>
+
+  </lightning-tabset>
+</lightning-card>
+</template>

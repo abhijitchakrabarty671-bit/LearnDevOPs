@@ -1,0 +1,9 @@
+.poster {
+    cursor: pointer;
+    border-radius: 8px;
+    transition: transform 0.2s;
+}
+
+.poster:hover {
+    transform: scale(1.05);
+}
